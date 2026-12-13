@@ -29,7 +29,7 @@ The **Kaiser Finance API** is built to handle robust financial operations, ledge
 
 Initial setup, ConfigModule, Prisma + Supabase connection, base structure, and global error handling:
 
-- [X] **Finalize project skeleton and initial commit:** Set up the initial Nest.js repository structure, environment variable templates, and README.md milestones so the project has a clean baseline commit.
+- [ X ] **Finalize project skeleton and initial commit:** Set up the initial Nest.js repository structure, environment variable templates, and README.md milestones so the project has a clean baseline commit.
 - [  ] **Configure ConfigModule with environment validation:** Load and validate environment variables via Nest.js ConfigModule so configuration issues fail fast on startup.
 - [  ] **Connect Prisma v7 and global error handling:** Configure stable Prisma v7 with the Supabase PostgreSQL database and add a global exception filter for consistent error responses.
 
