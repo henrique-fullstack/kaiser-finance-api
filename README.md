@@ -18,23 +18,20 @@ The **Kaiser Finance API** is built to handle robust financial operations, ledge
 ## Tech Stack & Architecture
 
 - **Framework:** [NestJS](https://nestjs.com/) (TypeScript)
-- **Database:** PostgreSQL
+- **Database:** PostgreSQL (Supabase)
 - **ORM:** [Prisma](https://www.prisma.io/)
-- **Containerization:** Docker & Docker Compose
 - **Authentication:** JWT & Refresh Tokens
 - **API Documentation:** Swagger / OpenAPI
 
 ---
 
-## Current Milestone: Milestone 1 — Core Infrastructure
+## Current Milestone: Milestone 1 — Core & Infrastructure
 
-The initial phase focuses on establishing a rock-solid foundation, environment configuration, and containerized development workflow:
+Initial setup, ConfigModule, Prisma + Supabase connection, base structure, and global error handling:
 
-- [ ] **NestJS Initialization:** Baseline project setup with strict TypeScript configuration.
-- [ ] **Containerization:** Docker & Docker Compose setup for localized development.
-- [ ] **Database Setup:** PostgreSQL containerization and connection testing.
-- [ ] **Environment Configuration:** Secure `.env` handling and validation schema.
-- [ ] **Modular Architecture:** Core folder structure, global filters, and base module setup.
+- [X] **Finalize project skeleton and initial commit:** Set up the initial Nest.js repository structure, environment variable templates, and README.md milestones so the project has a clean baseline commit.
+- [  ] **Configure ConfigModule with environment validation:** Load and validate environment variables via Nest.js ConfigModule so configuration issues fail fast on startup.
+- [  ] **Connect Prisma v7 and global error handling:** Configure stable Prisma v7 with the Supabase PostgreSQL database and add a global exception filter for consistent error responses.
 
 ---
 
@@ -42,7 +39,7 @@ The initial phase focuses on establishing a rock-solid foundation, environment c
 
 ### Prerequisites
 - Node.js (v20+)
-- Docker & Docker Compose
+- A Supabase project with a PostgreSQL database connection string
 
 ### Running Locally
 
@@ -58,18 +55,13 @@ The initial phase focuses on establishing a rock-solid foundation, environment c
    cp .env.example .env
    ```
 
-3. **Start Database Services:**
-   ```bash
-   docker-compose up -d
-   ```
-
-4. **Install Dependencies & Run Migrations:**
+3. **Install Dependencies & Run Migrations:**
    ```bash
    npm install
    npx prisma migrate dev
    ```
 
-5. **Start Application:**
+4. **Start Application:**
    ```bash
    npm run start:dev
    ```
